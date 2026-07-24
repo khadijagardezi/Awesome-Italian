@@ -27,6 +27,9 @@ Each level includes:
 - flashcards
 - example resources
 
+### Apps & Courses
+- [Ti App](https://thuisitaliaans.com/app-ti) - A comprehensive Italian learning course from A1 to C2 with CEFR paths, a 4,000+ word dictionary, and graded classic novels, supporting 14 languages: English, Italian, Dutch, French, Spanish, German, Portuguese, Romanian, Arabic, Chinese, Albanian, Bengali, Tigrinya, and Ukrainian.
+
 ## Extra Learning Resources
 
 ### YouTube
@@ -34,6 +37,9 @@ Italian learning channels and educational content.
 
 ### Blogs
 Blogs about Italian language, culture, and learning strategies.
+
+### Books & Literature
+- [Thuis Italiaans Books](https://thuisitaliaans.com/books) - Italian classic novels and themed cultural books rewritten and graded for every proficiency level (A1-C2) with integrated dictionaries.
 
 ### Podcasts
 Podcasts for improving listening comprehension and discovering Italian culture, categorized by level:
