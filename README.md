@@ -63,6 +63,8 @@ This section will highlight technology and innovation in Italy.
 ### Open Source Projects
 Notable open-source tools created by Italian developers.
 
+- [The Concise TypeScript Book](https://gibbok.github.io/typescript-book/it-it/) - Libro TypeScript gratuito e open source, dai fondamenti ai concetti avanzati.
+
 ### Tech Companies
 Italian startups and major technology companies.
 
