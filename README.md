@@ -29,6 +29,9 @@ Each level includes:
 
 ## Extra Learning Resources
 
+### Reading
+- [Library of Alexandria – Learn Italian by reading](https://libraryofalexandria.com/pages/learn-italian) - Classic books to read and listen to in Italian, graded by level, with a free preview of every book and a free trial.
+
 ### YouTube
 Italian learning channels and educational content.
 
