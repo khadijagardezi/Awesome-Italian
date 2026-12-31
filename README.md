@@ -55,6 +55,7 @@ Podcasts for improving listening comprehension and discovering Italian culture, 
 
 ### Movies & TV Series
 Recommended Italian movies and series for immersive learning.
+- [Beeblio](https://beebl.io/) - Reader that generates Italian stories, dialogues, and articles at your level, with in-context word meanings, audio, and spaced repetition for saved words.
 
 ## Italian Tech Ecosystem (coming soon)
 
